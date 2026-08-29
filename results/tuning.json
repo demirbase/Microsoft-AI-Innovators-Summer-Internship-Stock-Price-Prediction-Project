@@ -1,0 +1,152 @@
+{
+  "epochs": 100,
+  "lr": 0.01,
+  "seed": 0,
+  "fit_scaler_on": "train",
+  "rows": [
+    {
+      "model": "Naive",
+      "lookback": 10,
+      "hidden": null,
+      "dropout": null,
+      "rmse": 12.35524940165471,
+      "mae": 8.348386137192431
+    },
+    {
+      "model": "LSTM",
+      "lookback": 10,
+      "hidden": 32,
+      "dropout": 0.0,
+      "rmse": 270.20163324068494,
+      "mae": 216.46480750403927
+    },
+    {
+      "model": "LSTM",
+      "lookback": 10,
+      "hidden": 32,
+      "dropout": 0.2,
+      "rmse": 275.2451668534577,
+      "mae": 220.68462896505463
+    },
+    {
+      "model": "LSTM",
+      "lookback": 10,
+      "hidden": 50,
+      "dropout": 0.0,
+      "rmse": 200.28790039263774,
+      "mae": 151.13478134003194
+    },
+    {
+      "model": "LSTM",
+      "lookback": 10,
+      "hidden": 50,
+      "dropout": 0.2,
+      "rmse": 208.71038929780445,
+      "mae": 158.19763107553274
+    },
+    {
+      "model": "GRU",
+      "lookback": 10,
+      "hidden": 32,
+      "dropout": 0.0,
+      "rmse": 189.73948847846628,
+      "mae": 156.0814947083939
+    },
+    {
+      "model": "GRU",
+      "lookback": 10,
+      "hidden": 32,
+      "dropout": 0.2,
+      "rmse": 203.13741590678993,
+      "mae": 168.2073253238716
+    },
+    {
+      "model": "GRU",
+      "lookback": 10,
+      "hidden": 50,
+      "dropout": 0.0,
+      "rmse": 153.5424941633705,
+      "mae": 123.12054164544293
+    },
+    {
+      "model": "GRU",
+      "lookback": 10,
+      "hidden": 50,
+      "dropout": 0.2,
+      "rmse": 161.8276187115491,
+      "mae": 130.46763179943807
+    },
+    {
+      "model": "Naive",
+      "lookback": 20,
+      "hidden": null,
+      "dropout": null,
+      "rmse": 12.374715594164973,
+      "mae": 8.367380676269532
+    },
+    {
+      "model": "LSTM",
+      "lookback": 20,
+      "hidden": 32,
+      "dropout": 0.0,
+      "rmse": 263.19584355520544,
+      "mae": 209.11370213826498
+    },
+    {
+      "model": "LSTM",
+      "lookback": 20,
+      "hidden": 32,
+      "dropout": 0.2,
+      "rmse": 272.985666620868,
+      "mae": 217.77073196411132
+    },
+    {
+      "model": "LSTM",
+      "lookback": 20,
+      "hidden": 50,
+      "dropout": 0.0,
+      "rmse": 160.7474115043661,
+      "mae": 115.85574188232422
+    },
+    {
+      "model": "LSTM",
+      "lookback": 20,
+      "hidden": 50,
+      "dropout": 0.2,
+      "rmse": 186.61373825571727,
+      "mae": 139.11363733927408
+    },
+    {
+      "model": "GRU",
+      "lookback": 20,
+      "hidden": 32,
+      "dropout": 0.0,
+      "rmse": 185.93105722347136,
+      "mae": 152.3842044576009
+    },
+    {
+      "model": "GRU",
+      "lookback": 20,
+      "hidden": 32,
+      "dropout": 0.2,
+      "rmse": 188.86184178747214,
+      "mae": 154.25401667277018
+    },
+    {
+      "model": "GRU",
+      "lookback": 20,
+      "hidden": 50,
+      "dropout": 0.0,
+      "rmse": 142.278776736901,
+      "mae": 110.41643529256184
+    },
+    {
+      "model": "GRU",
+      "lookback": 20,
+      "hidden": 50,
+      "dropout": 0.2,
+      "rmse": 150.04501459374882,
+      "mae": 119.35586186726889
+    }
+  ]
+}

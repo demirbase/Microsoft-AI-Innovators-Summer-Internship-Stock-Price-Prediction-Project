@@ -1,0 +1,43 @@
+{
+  "config": {
+    "csv_path": "data/stock_prices.csv",
+    "lookback": 20,
+    "train_frac": 0.8,
+    "fit_scaler_on": "train",
+    "hidden_dim": 50,
+    "num_layers": 2,
+    "dropout": 0.0,
+    "epochs": 100,
+    "lr": 0.01,
+    "seed": 0
+  },
+  "results": {
+    "Naive": {
+      "mse": 153.13358603646978,
+      "rmse": 12.374715594164973,
+      "mae": 8.367380676269532,
+      "mape_pct": 1.1207206193131682,
+      "directional_accuracy_pct": 0.0,
+      "train_time_sec": 0.0,
+      "params": 0
+    },
+    "LSTM": {
+      "mse": 25839.730305354013,
+      "rmse": 160.7474115043661,
+      "mae": 115.85574188232422,
+      "mape_pct": 12.476527275216085,
+      "directional_accuracy_pct": 46.0,
+      "train_time_sec": 6.629603147506714,
+      "params": 31051
+    },
+    "GRU": {
+      "mse": 20243.250309748917,
+      "rmse": 142.278776736901,
+      "mae": 110.41643529256184,
+      "mape_pct": 12.177772994566965,
+      "directional_accuracy_pct": 44.666666666666664,
+      "train_time_sec": 6.1722681522369385,
+      "params": 23301
+    }
+  }
+}
