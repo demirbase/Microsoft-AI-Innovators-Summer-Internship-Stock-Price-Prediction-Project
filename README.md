@@ -1,4 +1,6 @@
-# Stock Price Prediction with PyTorch — LSTM vs. GRU
+# Microsoft AI Innovators Summer Internship — Stock Price Prediction
+
+**Next-day close price forecasting with PyTorch: LSTM vs. GRU**
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c)
